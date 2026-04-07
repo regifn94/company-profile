@@ -1,0 +1,158 @@
+const content = {
+  id: {
+    nav: { home: "Beranda", services: "Layanan", portfolio: "Portofolio", about: "Tentang", contact: "Kontak" },
+    hero: {
+      tagline: "Inovasi Teknologi untuk Masa Depan",
+      sub: "Kami membangun solusi digital yang cerdas, skalabel, dan berdampak nyata bagi bisnis Anda.",
+      cta1: "Lihat Layanan",
+      cta2: "Hubungi Kami",
+    },
+    stats: [
+      { value: "120+", label: "Proyek Selesai" },
+      { value: "8+", label: "Tahun Pengalaman" },
+      { value: "50+", label: "Klien Puas" },
+      { value: "15", label: "Tenaga Ahli" },
+    ],
+    services: {
+      title: "Layanan Kami",
+      sub: "Solusi teknologi end-to-end yang dirancang untuk kebutuhan bisnis modern",
+      items: [
+        { icon: "◈", title: "Pengembangan Web", desc: "Aplikasi web modern dengan performa tinggi menggunakan teknologi terkini seperti React, Next.js, dan Node.js." },
+        { icon: "◉", title: "Aplikasi Mobile", desc: "Solusi mobile cross-platform iOS & Android yang intuitif dan bertenaga untuk menjangkau pengguna di mana saja." },
+        { icon: "◍", title: "Cloud & DevOps", desc: "Infrastruktur cloud yang skalabel, aman, dan otomatis dengan CI/CD pipeline untuk percepatan deployment." },
+        { icon: "◎", title: "Kecerdasan Buatan", desc: "Implementasi AI dan machine learning untuk otomasi proses bisnis, analitik prediktif, dan pengalaman pengguna cerdas." },
+        { icon: "◌", title: "Konsultasi IT", desc: "Konsultasi strategis untuk transformasi digital, arsitektur sistem, dan optimasi proses teknologi bisnis Anda." },
+        { icon: "◑", title: "Keamanan Siber", desc: "Perlindungan menyeluruh dari audit keamanan, penetration testing, hingga implementasi protokol keamanan enterprise." },
+      ],
+    },
+    portfolio: {
+      title: "Portofolio",
+      sub: "Proyek-proyek pilihan yang mencerminkan kemampuan dan dedikasi kami",
+      items: [
+        { tag: "E-Commerce", title: "Platform Retail Digital", desc: "Sistem e-commerce skala enterprise dengan 200k+ transaksi/bulan.", tech: ["React", "Node.js", "PostgreSQL"] },
+        { tag: "FinTech", title: "Aplikasi Manajemen Keuangan", desc: "Solusi fintech untuk 30.000+ pengguna aktif dengan fitur analitik real-time.", tech: ["Flutter", "Django", "AWS"] },
+        { tag: "Kesehatan", title: "Sistem Telemedicine", desc: "Platform konsultasi kesehatan digital yang menghubungkan dokter dan pasien.", tech: ["React Native", "FastAPI", "GCP"] },
+        { tag: "Logistik", title: "Manajemen Armada Cerdas", desc: "Sistem tracking dan optimasi rute armada berbasis AI untuk efisiensi operasional.", tech: ["Vue.js", "Python", "MongoDB"] },
+        { tag: "Edukasi", title: "Platform Learning Management", desc: "LMS interaktif dengan fitur gamifikasi untuk 10k+ pelajar aktif.", tech: ["Next.js", "Rails", "Redis"] },
+        { tag: "SaaS", title: "Business Intelligence Dashboard", desc: "Dashboard analitik bisnis real-time dengan visualisasi data dinamis.", tech: ["React", "Go", "ClickHouse"] },
+      ],
+    },
+    about: {
+      title: "Tentang Kami",
+      sub: "Lebih dari sekadar penyedia teknologi — kami adalah mitra pertumbuhan digital Anda",
+      story: "Daksa Patra Tech berdiri dengan visi menjadi katalis transformasi digital di Indonesia. Berakar dari semangat inovasi dan keahlian mendalam, kami menggabungkan teknologi mutakhir dengan pemahaman konteks lokal untuk menghadirkan solusi yang benar-benar berdampak.",
+      story2: "Setiap proyek adalah perjalanan kolaborasi — mulai dari ideasi hingga deployment, kami berjalan bersama klien untuk memastikan setiap solusi menjawab tantangan nyata bisnis.",
+      values: [
+        { icon: "◈", title: "Inovasi Berkelanjutan", desc: "Selalu berada di garis terdepan teknologi." },
+        { icon: "◉", title: "Integritas Penuh", desc: "Transparansi dan kejujuran dalam setiap langkah." },
+        { icon: "◎", title: "Dampak Nyata", desc: "Solusi yang terukur dan menghasilkan nilai bisnis." },
+        { icon: "◑", title: "Kolaborasi Sejati", desc: "Mitra terpercaya, bukan sekadar vendor." },
+      ],
+      teamLabel: "Tim Kami",
+      team: [
+        { name: "Arjuna Prakasa", role: "CEO & Founder", init: "AP" },
+        { name: "Sinta Dewi", role: "CTO", init: "SD" },
+        { name: "Bagas Wicaksono", role: "Lead Engineer", init: "BW" },
+        { name: "Nadia Putri", role: "Head of Design", init: "NP" },
+      ],
+    },
+    contact: {
+      title: "Hubungi Kami",
+      sub: "Siap memulai proyek bersama? Mari diskusikan ide Anda",
+      info: [
+        { icon: "◈", label: "Email", value: "hello@daksapatratech.id" },
+        { icon: "◉", label: "Telepon", value: "+62 21 5555 8888" },
+        { icon: "◎", label: "Alamat", value: "Jl. Sudirman Kav. 52, Jakarta Selatan 12190" },
+      ],
+      form: {
+        name: "Nama Lengkap",
+        email: "Alamat Email",
+        message: "Ceritakan proyek Anda...",
+        send: "Kirim Pesan",
+        successTitle: "Pesan Terkirim!",
+        successSub: "Kami akan segera menghubungi Anda.",
+        sendAgain: "Kirim Lagi",
+      },
+    },
+    footer: "Hak cipta dilindungi",
+  },
+  en: {
+    nav: { home: "Home", services: "Services", portfolio: "Portfolio", about: "About", contact: "Contact" },
+    hero: {
+      tagline: "Technology Innovation for the Future",
+      sub: "We build smart, scalable, and impactful digital solutions that accelerate your business growth.",
+      cta1: "Our Services",
+      cta2: "Get in Touch",
+    },
+    stats: [
+      { value: "120+", label: "Projects Delivered" },
+      { value: "8+", label: "Years Experience" },
+      { value: "50+", label: "Happy Clients" },
+      { value: "15", label: "Expert Engineers" },
+    ],
+    services: {
+      title: "Our Services",
+      sub: "End-to-end technology solutions designed for modern business needs",
+      items: [
+        { icon: "◈", title: "Web Development", desc: "High-performance modern web apps using cutting-edge technology like React, Next.js, and Node.js." },
+        { icon: "◉", title: "Mobile Applications", desc: "Intuitive cross-platform iOS & Android mobile solutions to reach your users anywhere." },
+        { icon: "◍", title: "Cloud & DevOps", desc: "Scalable, secure, automated cloud infrastructure with CI/CD pipelines for rapid deployment." },
+        { icon: "◎", title: "Artificial Intelligence", desc: "AI and machine learning implementation for process automation, predictive analytics, and smart UX." },
+        { icon: "◌", title: "IT Consulting", desc: "Strategic consulting for digital transformation, system architecture, and technology process optimization." },
+        { icon: "◑", title: "Cyber Security", desc: "Comprehensive protection from security audits, penetration testing to enterprise security protocol implementation." },
+      ],
+    },
+    portfolio: {
+      title: "Portfolio",
+      sub: "Selected projects reflecting our capabilities and dedication",
+      items: [
+        { tag: "E-Commerce", title: "Digital Retail Platform", desc: "Enterprise-scale e-commerce system handling 200k+ monthly transactions.", tech: ["React", "Node.js", "PostgreSQL"] },
+        { tag: "FinTech", title: "Financial Management App", desc: "Fintech solution for 30,000+ active users with real-time analytics features.", tech: ["Flutter", "Django", "AWS"] },
+        { tag: "Healthcare", title: "Telemedicine System", desc: "Digital health consultation platform connecting doctors and patients seamlessly.", tech: ["React Native", "FastAPI", "GCP"] },
+        { tag: "Logistics", title: "Smart Fleet Management", desc: "AI-based fleet tracking and route optimization system for operational efficiency.", tech: ["Vue.js", "Python", "MongoDB"] },
+        { tag: "Education", title: "Learning Management Platform", desc: "Interactive LMS with gamification features for 10k+ active learners.", tech: ["Next.js", "Rails", "Redis"] },
+        { tag: "SaaS", title: "Business Intelligence Dashboard", desc: "Real-time business analytics dashboard with dynamic data visualization.", tech: ["React", "Go", "ClickHouse"] },
+      ],
+    },
+    about: {
+      title: "About Us",
+      sub: "More than a technology provider — we are your digital growth partner",
+      story: "Daksa Patra Tech was founded with the vision of becoming a catalyst for digital transformation in Indonesia. Rooted in a spirit of innovation and deep expertise, we combine cutting-edge technology with local context understanding to deliver solutions that truly make an impact.",
+      story2: "Every project is a collaborative journey — from ideation to deployment, we walk alongside our clients to ensure every solution addresses real business challenges.",
+      values: [
+        { icon: "◈", title: "Continuous Innovation", desc: "Always at the forefront of technology." },
+        { icon: "◉", title: "Full Integrity", desc: "Transparency and honesty in every step." },
+        { icon: "◎", title: "Real Impact", desc: "Measurable solutions that create business value." },
+        { icon: "◑", title: "True Collaboration", desc: "A trusted partner, not just a vendor." },
+      ],
+      teamLabel: "Our Team",
+      team: [
+        { name: "Arjuna Prakasa", role: "CEO & Founder", init: "AP" },
+        { name: "Sinta Dewi", role: "CTO", init: "SD" },
+        { name: "Bagas Wicaksono", role: "Lead Engineer", init: "BW" },
+        { name: "Nadia Putri", role: "Head of Design", init: "NP" },
+      ],
+    },
+    contact: {
+      title: "Contact Us",
+      sub: "Ready to start a project together? Let's discuss your idea",
+      info: [
+        { icon: "◈", label: "Email", value: "hello@daksapatratech.id" },
+        { icon: "◉", label: "Phone", value: "+62 21 5555 8888" },
+        { icon: "◎", label: "Address", value: "Jl. Sudirman Kav. 52, South Jakarta 12190" },
+      ],
+      form: {
+        name: "Full Name",
+        email: "Email Address",
+        message: "Tell us about your project...",
+        send: "Send Message",
+        successTitle: "Message Sent!",
+        successSub: "We'll get back to you shortly.",
+        sendAgain: "Send Another",
+      },
+    },
+    footer: "All rights reserved",
+  },
+};
+
+export default content;
